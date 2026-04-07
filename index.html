@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DNProxy.net | Building Digital Freedom</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=JetBrains+Mono&display=swap');
+        body { background-color: #020617; font-family: 'Plus Jakarta Sans', sans-serif; }
+        .mono { font-family: 'JetBrains Mono', monospace; }
+        .glass { background: rgba(15, 23, 42, 0.6); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.05); }
+        .gradient-text { background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero-glow { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 100%; height: 600px; background: radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.15) 0%, transparent 70%); z-index: -1; }
+    </style>
+</head>
+<body class="text-slate-300 selection:bg-sky-500/30">
+
+    <div class="hero-glow"></div>
+
+    <nav class="container mx-auto px-6 py-8 flex justify-between items-center">
+        <div class="flex items-center gap-3">
+            <svg width="40" height="40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 5L89.4 27.5V72.5L50 95L10.6 72.5V27.5L50 5Z" fill="#0F172A" stroke="#38BDF8" stroke-width="2"/>
+                <path d="M35 35H55C57.7 35 60 37.2 60 40V45" stroke="#38BDF8" stroke-width="5" stroke-linecap="round"/>
+                <path d="M65 65H45C42.3 65 40 62.8 40 60V55" stroke="#38BDF8" stroke-width="5" stroke-linecap="round"/>
+            </svg>
+            <span class="text-xl font-800 tracking-tighter text-white">DN<span class="text-sky-400">Proxy</span><span class="text-slate-500 font-normal">.net</span></span>
+        </div>
+        <div class="flex gap-6 items-center">
+            <a href="https://github.com/dnproxy/" class="text-sm font-semibold hover:text-white transition flex items-center gap-2">
+                <i class="fab fa-github text-lg"></i> <span class="hidden sm:inline">GitHub</span>
+            </a>
+        </div>
+    </nav>
+
+    <header class="container mx-auto px-6 pt-24 pb-20 text-center">
+        <div class="inline-block px-4 py-1.5 mb-6 rounded-full border border-sky-500/20 bg-sky-500/5 text-sky-400 text-xs font-bold tracking-widest uppercase">
+            Now Live: Global Infrastructure
+        </div>
+        <h1 class="text-5xl md:text-7xl font-800 text-white mb-8 tracking-tight">
+            Building <span class="gradient-text">Digital Freedom.</span>
+        </h1>
+        <p class="text-lg md:text-xl text-slate-400 max-w-2xl mx-auto mb-12 leading-relaxed">
+            A high-performance, open-source DNS proxy layer designed to reclaim privacy and bypass network restrictions.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-4">
+            <a href="https://github.com/dnproxy/" class="bg-sky-500 hover:bg-sky-400 text-white px-10 py-4 rounded-xl font-bold transition-all shadow-lg shadow-sky-500/20">
+                Get Started
+            </a>
+            <a href="#about" class="glass hover:bg-slate-800/50 text-white px-10 py-4 rounded-xl font-bold transition-all">
+                Learn More
+            </a>
+        </div>
+    </header>
+
+    <section class="py-20 border-y border-slate-800/50 bg-slate-900/20">
+        <div class="container mx-auto px-6">
+            <p class="text-center text-xs font-bold tracking-[0.3em] text-slate-500 uppercase mb-12">Proudly backed by</p>
+            <div class="flex flex-wrap justify-center items-center gap-12 md:gap-24">
+                <a href="https://dnbx.de" class="group text-center">
+                    <div class="text-2xl font-800 text-slate-400 group-hover:text-white transition">DnBx<span class="text-sky-500">.de</span></div>
+                </a>
+                <a href="https://xpsystems.eu" class="group text-center">
+                    <div class="text-2xl font-800 text-slate-400 group-hover:text-white transition">xpsystems<span class="text-slate-500">.eu</span></div>
+                </a>
+                <a href="https://mtex.dev" class="group text-center">
+                    <div class="text-2xl font-800 text-slate-400 group-hover:text-emerald-400 transition">MTEX.dev</div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="container mx-auto px-6 py-32">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="text-3xl font-800 text-white mb-6">Why DNProxy?</h2>
+                <p class="text-slate-400 mb-8 leading-relaxed">
+                    In an era of increasing digital surveillance and regional blocking, DNProxy provides the essential middleware to ensure your DNS traffic remains yours. We focus on lightweight, transparent, and ultra-fast proxying.
+                </p>
+                <ul class="space-y-4">
+                    <li class="flex items-center gap-3 text-slate-200">
+                        <i class="fas fa-check-circle text-sky-500"></i> Encrypted DNS-over-HTTPS (DoH) support
+                    </li>
+                    <li class="flex items-center gap-3 text-slate-200">
+                        <i class="fas fa-check-circle text-sky-500"></i> Zero-logging infrastructure
+                    </li>
+                    <li class="flex items-center gap-3 text-slate-200">
+                        <i class="fas fa-check-circle text-sky-500"></i> Native IPv6 Neighbor Discovery Proxying
+                    </li>
+                </ul>
+            </div>
+            <div class="glass p-8 rounded-3xl relative overflow-hidden">
+                <div class="mono text-xs text-sky-500 mb-4 opacity-50">// System Status: Active</div>
+                <div class="space-y-3 font-mono text-sm">
+                    <p class="text-emerald-400">> Initializing DNProxy node...</p>
+                    <p class="text-slate-500">> Handshaking with upstream (dnproxy.net)</p>
+                    <p class="text-slate-300">> Connection Secured: TLS 1.3</p>
+                    <p class="text-slate-300">> Status: <span class="bg-emerald-500/20 text-emerald-400 px-2 rounded">Bypassing Restrictions</span></p>
+                </div>
+                <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-sky-500/10 rounded-full blur-3xl"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="border-t border-slate-800/50 py-12">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="text-sm text-slate-500">
+                &copy; 2026 DNProxy. Built for a free internet.
+            </div>
+            <div class="flex gap-8">
+                <a href="https://github.com/dnproxy/" class="text-slate-500 hover:text-white transition">Source</a>
+                <a href="mailto:hello@dnproxy.net" class="text-slate-500 hover:text-white transition">Contact</a>
+                <a href="https://xpsystems.de" class="text-slate-500 hover:text-white transition">Legal</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
